@@ -1,0 +1,33 @@
+:host {
+  font-family: sans-serif;
+  display: block;
+  max-width: 320px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+p {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
